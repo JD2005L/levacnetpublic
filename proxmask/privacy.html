@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy policy: ProxMask</title>
+  <meta name="description" content="Privacy policy for the ProxMask Chrome extension.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="">ProxMask</a>
+    <nav aria-label="Page">
+      <a href="./#features">Features</a>
+      <a href="./#setup">Setup</a>
+      <a href="./#support">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="label">// Privacy policy</p>
+    <h1>Privacy policy: ProxMask</h1>
+    <p><em>Last updated: 2026-12-01</em></p>
+    <p class="lead">ProxMask is a Chrome extension that gives the Proxmox VE and Proxmox Backup Server web interfaces a modern, dark, reorganized layout. It works entirely in your browser: nothing is installed on your servers. This policy explains what it handles and where that data goes.</p>
+    <p class="lead"><strong>In short:</strong> ProxMask collects nothing. It has no server and sends nothing to its developer or any third party. It runs only on the server addresses you turn it on for, talks only to those servers, and keeps its settings in your own browser.</p>
+
+    <section>
+      <h2>Where it runs</h2>
+      <p>ProxMask has no access to any website when you install it. When you open your server's web interface, click the ProxMask icon and tick <strong>Use ProxMask on this site</strong>, Chrome asks you to allow that one address (for example <code>https://pve.example.lan:8006</code>). ProxMask then runs on that address only, until you untick it.</p>
+    </section>
+
+    <section>
+      <h2>What the extension accesses</h2>
+      <table>
+        <thead><tr><th>Data</th><th>Where it comes from</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>The address of the tab you open the ProxMask popup on</td><td>Chrome, when you click the ProxMask icon</td><td>To show whether ProxMask is on for that server and to turn it on or off.</td></tr>
+          <tr><td>What the Proxmox web interface shows: guests, nodes, storage, tasks, backups and their settings</td><td>The Proxmox page you are on</td><td>To draw ProxMask's views of the same information. Used in the page, not stored.</td></tr>
+          <tr><td>Chart history, storage contents, guest configurations, task lists, datastore status</td><td>Read-only requests to the same server's API, with the session you are already signed in with</td><td>For the views that show more than the page already loaded (charts, the storage file browser, the backup browser). Used in the page, not stored.</td></tr>
+          <tr><td>The Proxmox product and version of each server you turned it on for</td><td>The Proxmox page</td><td>To choose the full layout or the theme only, and to show it in the popup.</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:14px">ProxMask never reads or stores your Proxmox password, session ticket or API tokens: you sign in through Proxmox's own login. Every action you take (start, shutdown, migrate, snapshot, restore, remove and the rest) goes through the server's own dialogs and confirmations; ProxMask never changes anything on a server by itself.</p>
+      <p>It does not collect browsing history, analytics or usage statistics, and does not run on any other website.</p>
+    </section>
+
+    <section>
+      <h2>Where data is stored</h2>
+      <ul>
+        <li><p><strong>Chrome Sync</strong> (<code>chrome.storage.sync</code>, only if you use Chrome Sync): the list of server addresses you turned ProxMask on for, and your ProxMask settings (default Guests layout and grouping, density, whether the sidebar starts collapsed). Chrome Sync is operated by Google under Google's privacy policy.</p></li>
+        <li><p><strong>This browser only</strong> (<code>chrome.storage.local</code>): for each of those addresses, the Proxmox product and version ProxMask detected, the mode it chose, and whether you chose <strong>Use the full layout anyway</strong>.</p></li>
+        <li><p><strong>The Proxmox page's own storage</strong> (the browser's local storage for that server's address, keys starting with <code>proxmask.</code> or <code>pm.</code>): the guests you pinned, choices the views remember (cards or table, grouping, collapsed groups, chart range), recent command palette entries, notices you dismissed, and when you last opened the tasks drawer. These are resource IDs and preferences, not your servers' data.</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Where data is sent</h2>
+      <p>Only to the Proxmox servers you turned ProxMask on for, as part of the views described above. The extension has no backend server, and no data is sent to the extension's developer or to any other party. Data is never sold or used for advertising, credit or any purpose unrelated to the extension's single purpose.</p>
+    </section>
+
+    <section>
+      <h2>Your control</h2>
+      <ul>
+        <li><p><strong>Turn it off for a server:</strong> untick <strong>Use ProxMask on this site</strong> in the popup. ProxMask stops running there and gives the address's permission back to Chrome.</p></li>
+        <li><p><strong>Reset dismissed notices</strong> is in ProxMask's settings.</p></li>
+        <li><p><strong>Uninstalling</strong> the extension makes Chrome delete its own storage. The few keys in a Proxmox page's local storage stay until you clear that site's data in Chrome.</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>Changes to this policy are published on this page, with the date above updated.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:James@Levac.net?subject=ProxMask%20privacy">James@Levac.net</a>, or the <a href="/#contact">contact form</a>.</p>
+    </section>
+
+    <p>ProxMask is an independent project, not affiliated with or endorsed by Proxmox Server Solutions GmbH. Proxmox is a trademark of Proxmox Server Solutions GmbH.</p>
+  </main>
+
+  <footer>
+    ProxMask by <a href="/">James Levac</a> · <a href="./">Home</a> · <a href="./#support">Support</a><br>
+    ProxMask is an independent project, not affiliated with or endorsed by Proxmox Server Solutions GmbH. Proxmox is a trademark of Proxmox Server Solutions GmbH.
+  </footer>
+</body>
+</html>

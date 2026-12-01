@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProxMask: a modern, dark console for Proxmox VE and Backup Server</title>
+  <meta name="description" content="A Chrome extension that gives the Proxmox VE and Proxmox Backup Server web interfaces a modern, dark, reorganized layout. Nothing is installed on your servers.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="page.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="">ProxMask</a>
+    <nav aria-label="Page">
+      <a href="#features">Features</a>
+      <a href="#setup">Setup</a>
+      <a href="#support">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero wide">
+      <div>
+        <p class="label">// Chrome extension</p>
+        <h1>A modern, dark console for your Proxmox servers</h1>
+        <p class="lead">ProxMask gives the Proxmox VE and Proxmox Backup Server web interfaces a modern, dark, reorganized layout. It runs entirely in your browser: nothing is installed on your servers, and turning it off brings the standard interface straight back.</p>
+        <div class="contact"><span class="note">Coming soon to the Chrome Web Store</span><a class="button" href="#setup">How to turn it on</a></div>
+      </div>
+      <img src="images/guests.png" width="1280" height="800" alt="ProxMask's Guests view with a top bar, a left rail and guests as cards grouped by type (sample data)">
+    </div>
+
+    <section id="where">
+      <p class="label">// What it changes</p>
+      <h2>A new layout, the same Proxmox underneath</h2>
+      <p>ProxMask redraws the navigation and the main pages. Every other panel and dialog keeps working, restyled to match.</p>
+      <div class="grid">
+        <div class="card"><h3>Top bar</h3><p>Breadcrumbs, a command palette to jump anywhere (<strong>Ctrl K</strong>), a New menu and a running-tasks indicator.</p></div>
+        <div class="card"><h3>Left rail</h3><p>Sections (Overview, Guests, Nodes, Storage, Network, Backups, Datacenter) instead of the long navigation tree, with the guests you pin below it.</p></div>
+        <div class="card"><h3>Overview</h3><p>Nodes online, guests running, failed tasks and capacity per node at a glance.</p></div>
+        <div class="card"><h3>Horizontal tabs</h3><p>Tabs across the top instead of the vertical configuration menu.</p></div>
+      </div>
+    </section>
+
+    <section id="features">
+      <p class="label">// Features</p>
+      <h2>Built for people who live in the Proxmox interface</h2>
+      <figure class="shot"><img src="images/guest-summary.png" width="1280" height="800" loading="lazy" alt="A guest summary in ProxMask with its configuration at a glance and CPU, memory, network and disk charts (sample data)"><figcaption>A guest summary: configuration, notes and charts on one page (sample data).</figcaption></figure>
+      <div class="grid">
+        <div class="card"><h3>Guests</h3><p>Cards or a table, grouped by type, node, tag or pool, with search and filters.</p></div>
+        <div class="card"><h3>Summaries and charts</h3><p>Guest and node configuration at a glance, notes, and CPU, memory, network and disk charts for the last hour, day or week.</p></div>
+        <div class="card"><h3>Hardware</h3><p>Hardware as cards, with pending changes called out.</p></div>
+        <div class="card"><h3>Snapshots</h3><p>A timeline that shows branches and which snapshots include RAM.</p></div>
+        <div class="card"><h3>Storage browser</h3><p>A file browser for ISO images, templates, backups and disk images, with search, filters and sorting. A disk image that a guest still uses cannot be removed by mistake.</p></div>
+        <div class="card"><h3>Tasks drawer</h3><p>Running and recent tasks in one place, with failures highlighted.</p></div>
+        <div class="card"><h3>Your preferences</h3><p>Comfortable or compact density, and your default layout and grouping, in ProxMask's settings.</p></div>
+      </div>
+    </section>
+
+    <section id="pbs">
+      <p class="label">// Proxmox Backup Server</p>
+      <h2>The same layout on Backup Server</h2>
+      <figure class="shot"><img src="images/backup-server.png" width="1280" height="800" loading="lazy" alt="ProxMask's Datastores overview on Proxmox Backup Server (sample data)"><figcaption>The Datastores overview on Proxmox Backup Server (sample data).</figcaption></figure>
+      <div class="grid">
+        <div class="card"><h3>Datastores overview</h3><p>Usage, deduplication, estimated full, maintenance mode, and the last garbage collection, prune, verify and sync runs, with failures standing out.</p></div>
+        <div class="card"><h3>Backup browser</h3><p>Filter by type, verify state or protection, search by group, guest name, notes or owner, pick a namespace, and expand groups to their snapshots and files.</p></div>
+      </div>
+    </section>
+
+    <section id="safe">
+      <p class="label">// Safe by design</p>
+      <h2>It changes how things look, not what they do</h2>
+      <div class="grid">
+        <div class="card"><h3>Native actions</h3><p>Every action (start, shutdown, migrate, snapshot, restore, remove and the rest) opens the server's own dialogs and confirmations, so permissions and task tracking work exactly as before. ProxMask never changes anything on a server by itself.</p></div>
+        <div class="card"><h3>Only where you turn it on</h3><p>It runs only on the addresses you turn it on for. Chrome asks for that one address, and nothing else.</p></div>
+        <div class="card"><h3>No tracking</h3><p>No ProxMask server, no analytics. It talks only to your own servers, with the session you are already signed in with, and sends nothing to the developer or anyone else.</p></div>
+        <div class="card"><h3>Settings that follow you</h3><p>Your settings stay in your browser, and follow you to your other computers if you use Chrome Sync.</p></div>
+      </div>
+    </section>
+
+    <section id="versions">
+      <p class="label">// Supported versions</p>
+      <h2>Proxmox VE 9 and Proxmox Backup Server 4</h2>
+      <p>Made with Proxmox VE 9.2 and Proxmox Backup Server 4.2. Other minor versions get the full layout with a notice. Other major versions get the dark theme over the standard layout, and the popup can switch them to the full layout anyway.</p>
+    </section>
+
+    <section id="setup">
+      <p class="label">// Setup</p>
+      <h2>Under a minute, once per server</h2>
+      <p>ProxMask has no access to any website when you install it. You turn it on for each server yourself.</p>
+      <ol class="steps">
+        <li><strong>Open your server's web interface</strong> and sign in as usual (<code>https://your-host:8006</code> for Proxmox VE, port 8007 for Backup Server).</li>
+        <li><strong>Click the ProxMask toolbar icon</strong> and tick <strong>Use ProxMask on this site</strong>.</li>
+        <li><strong>Allow the one-site permission</strong> when Chrome asks. The page reloads in ProxMask's layout.</li>
+        <li><strong>To turn it off,</strong> untick the same box. The standard interface comes back and Chrome gets the address's permission back.</li>
+      </ol>
+    </section>
+
+    <section id="support">
+      <p class="label">// Support</p>
+      <h2>Getting help</h2>
+      <p>Questions, a bug, or an idea? Get in touch. Mention your Chrome version, your Proxmox product and version, and what you see.</p>
+      <div class="contact">
+        <a class="button primary" href="mailto:James@Levac.net?subject=ProxMask%20support">Email James@Levac.net</a>
+        <a class="button" href="/#contact">Contact form</a>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <p class="label">// Privacy</p>
+      <h2>Private by design</h2>
+      <p>ProxMask collects nothing. No server, no analytics, nothing sent to the developer. It runs only on the server addresses you turn it on for and keeps its settings in your browser. <a href="privacy.html">Read the privacy policy</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    ProxMask by <a href="/">James Levac</a> · <a href="privacy.html">Privacy policy</a> · <a href="#support">Support</a><br>
+    ProxMask is an independent project, not affiliated with or endorsed by Proxmox Server Solutions GmbH. Proxmox is a trademark of Proxmox Server Solutions GmbH.
+  </footer>
+</body>
+</html>
